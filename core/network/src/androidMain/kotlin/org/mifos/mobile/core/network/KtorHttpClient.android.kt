@@ -26,7 +26,7 @@ actual val ktorHttpClient: HttpClient
         expectSuccess = true
         install(HttpTimeout) {
             socketTimeoutMillis = 60_000
-            requestTimeoutMillis = 60_000
+            requestTimeoutMillis = 250
         }
 
         install(Logging) {
